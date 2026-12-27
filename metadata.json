@@ -1,0 +1,6 @@
+{
+  "name": "Website Guide",
+  "description": "Simple, professional websites for local businesses. View sample work, compare packages, and send your order on WhatsApp.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
